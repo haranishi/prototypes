@@ -30,12 +30,12 @@ Unity ライセンスが未有効化のため、**Unity 上では一度もコン
 | Scene 生成・WebGL Build・起動・操作・フレームレート | **未実施** |
 | G1〜G5 の受入ゲート | **未判定**（G1 の原因一致だけ機械判定を用意した） |
 
-検証ツールは `/Users/hara/Projects/_scripts/unity-offline-check/`。
+検証ツールは `/path/to/unity-offline-check/`。
 
 ```bash
-cd /Users/hara/Projects/_scripts/unity-offline-check
-node check.mjs     /Users/hara/Projects/thief-infiltration-game
-node run-tests.mjs /Users/hara/Projects/thief-infiltration-game
+cd /path/to/unity-offline-check
+node check.mjs     /path/to/thief-infiltration-game
+node run-tests.mjs /path/to/thief-infiltration-game
 ```
 
 ## Unity で動かす（ライセンス有効化後）
@@ -59,3 +59,9 @@ WebGL Build は `Builds/WebGL` に出る。圧縮は切ってあるので素の 
 - **Windows Build Support は未導入**。Windows ビルドはモジュール追加後の工程。
 - 20ケースの ID・原因・発生源はログとHUDの分類追跡に使う。表示名へ置き換えない。
 - G1〜G3 が未達のまま2軒目を作らない。物量で不合格を隠すと量産性の判定ができなくなる。
+
+## ライセンス
+
+自作のコード・資料は [MIT License](LICENSE) で公開しています。
+外部ライブラリ・素材・フォントは各権利者のライセンスに従い、このMITライセンスでは再許諾しません。
+ソース公開は、サービスの一般提供・ストア配布・本番運用の安全性を保証するものではありません。

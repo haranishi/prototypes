@@ -7,7 +7,7 @@ CodexとClaude CodeのローカルMCP設定を読み取り、サーバー名・�
 ## 起動
 
 ```bash
-cd /Users/hara/Projects/mcp-catalog
+cd /path/to/mcp-catalog
 npm start
 ```
 
@@ -64,3 +64,9 @@ Node.js標準テストで、両設定形式、重複統合、状態判定、Mark
 - macOSアプリとしての署名・配布
 
 企画判断と次の検証はObsidianの `MCP管理・能力カタログ_企画` に記録しています。
+
+## ライセンス
+
+自作のコード・資料は [MIT License](LICENSE) で公開しています。
+外部ライブラリ・素材・フォントは各権利者のライセンスに従い、このMITライセンスでは再許諾しません。
+ソース公開は、サービスの一般提供・ストア配布・本番運用の安全性を保証するものではありません。

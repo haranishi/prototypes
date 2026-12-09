@@ -1,0 +1,16 @@
+{
+  "name": "kyaraben",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "絵を1枚えらぶと、キャラ弁の材料・前の晩と朝の段取り・食材ごとの実寸の型紙まで出す",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "test:unit": "node --test \"tests/unit/*.test.mjs\"",
+    "test:e2e": "node /Users/hara/Projects/hundred-days/node_modules/@playwright/test/cli.js test -c tests/e2e/playwright.config.mjs",
+    "fixtures": "node tools/make-fixtures.mjs",
+    "samples": "node tools/make-samples.mjs",
+    "og": "node tools/make-og.mjs",
+    "build": "node tools/build.mjs"
+  }
+}

@@ -1,0 +1,36 @@
+名前	判定	理由	既定ブランチ	調べた時点のコミット	コミット数	持ってくるブランチ	公開中のページ
+ai-dinner-match	まとめる	止まっている（最後のコミット 2026-10-30）。公開中のページは GitHub とつながっていない	main	f4ebc1b2c733	3		ai-dinner-match.pages.dev
+ai-export-to-obsidian-oss	まとめる	止まっている（最後のコミット 2026-10-30）	main	d9614260ee59	2		
+airport-inspection-game	まとめる	止まっている（最後のコミット 2026-10-30）	main	107cb74fd034	3		
+akita-rhythm-game	まとめる	止まっている（最後のコミット 2026-10-30）。公開中のページは GitHub とつながっていない	main	8ea1244896fe	3		akita-rhythm-game.pages.dev
+business-apps-rs	まとめる	止まっている（最後のコミット 2026-10-15）	main	4416fd27012c	27	feat/saved-record-views（PR #14）	
+caromira-oss	まとめる	止まっている（最後のコミット 2026-11-18）	main	196b75bd9b9b	15		
+emerging-domain-radar	まとめる	止まっている（最後のコミット 2026-11-18）	main	b13701bdea8f	15		
+haranishi	残す	プロフィールの表示に使うリポジトリ（最後のコミット 2026-12-05）	main	865ca2fa2b18			
+hundred-days	残す	100日チャレンジの本体（公開サイトと自動の配置）（最後のコミット 2026-12-04）	main	4db329ef4a56			
+irori	残す	記事からリンクされている（最後のコミット 2026-11-19）	main	c98be3b852b3			
+kamakura-no-zanka	残す	作業中（最後のコミット 2026-12-09）	main	423d23c6adf8			
+kotoba-tsuji-oss	まとめる	止まっている（最後のコミット 2026-10-03）	main	4e309a052730	1		
+kyaraben	まとめる	止まっている（最後のコミット 2026-10-03）	main	738e92927bc9	2		
+listing-value-estimator	まとめる	止まっている（最後のコミット 2026-10-30）。公開中のページは GitHub とつながっていない	main	07d22f3b7ac3	3		listing-value-estimator.pages.dev
+machi-oss	まとめる	止まっている（最後のコミット 2026-10-30）	main	6a4032e608b2	4		
+magtrace	まとめる	止まっている（最後のコミット 2026-10-03）	main	93740d632531	3		
+mcp-catalog	まとめる	止まっている（最後のコミット 2026-10-03）	main	e7ad5fe64dd5	2		
+menu-bar-pet	まとめる	止まっている（最後のコミット 2026-10-11）	main	126c1ece148e	4		
+net-monitor-oss	まとめる	止まっている（最後のコミット 2026-10-30）	main	13edaf99a533	2		
+nova-site	まとめる	止まっている（最後のコミット 2026-10-22）	main	b536850db36e	3		
+pagecrate	残す	公開中のアプリのソースで、紹介ページからリンクされている（最後のコミット 2026-11-18）	main	4b987b379084			
+police-dog-detection-game	まとめる	止まっている（最後のコミット 2026-10-30）	main	3fb95dffde0f	3		
+pricescope-oss	まとめる	止まっている（最後のコミット 2026-10-30）	main	8c43b2374f81	4		
+rairakku	残す	事業の公式サイト（本番。Vercel と連携）（最後のコミット 2026-12-08）	main	5cddc73bc5e2			
+relay	残す	定期実行の Worker が動いている（最後のコミット 2026-11-19）	main	2069eb2bbdd8			
+rep-gate	まとめる	止まっている（最後のコミット 2026-11-18）。公開中のページは GitHub とつながっていない	main	36f30b025ce9	15		rep-gate.pages.dev
+rill-chat	残す	リリースの配布物がある（最後のコミット 2026-11-20）	main	c56588aaaa67			
+seifu-toben	まとめる	止まっている（最後のコミット 2026-11-19）	main	43b15836f682	14		
+senkocal-oss	まとめる	止まっている（最後のコミット 2026-11-18）	main	e9691b5f03e1	12		
+sonomama-code-oss	まとめる	止まっている（最後のコミット 2026-11-18）	main	96136f7ef302	4		
+sutemail-oss	まとめる	止まっている（最後のコミット 2026-11-18）	main	973e6a9f30ad	21		
+tanalog-oss	まとめる	止まっている（最後のコミット 2026-10-30）	main	d0dd48ef7159	4		
+thief-infiltration-game	まとめる	止まっている（最後のコミット 2026-10-03）	main	111d6b85c426	2		
+web3d-practice	まとめる	止まっている（最後のコミット 2026-10-03）	main	1a36e819cd65	3		
+zaridasu-oss	残す	公開サイト zaridasu.com とつながっている（最後のコミット 2026-11-24）	main	06fdd266bbcb			

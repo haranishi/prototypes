@@ -1,0 +1,37 @@
+{
+  "feature_name": "public-consolidation",
+  "created_at": "2026-12-09T06:30:00Z",
+  "updated_at": "2026-12-09T06:30:00Z",
+  "language": "ja",
+  "phase": "implementation",
+  "approvals": {
+    "requirements": {
+      "generated": true,
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": true
+    }
+  },
+  "approval_basis": "保守者が、止まっている公開の試作26本をここへまとめ、元のリポジトリを消すと決めた（2026-12-09）。元のリポジトリの削除は、保守者の了承を得てから行う",
+  "ready_for_implementation": true,
+  "documents": {
+    "requirements": [
+      "requirements.md"
+    ],
+    "design": [
+      "design.md"
+    ],
+    "tasks": [
+      "tasks.md"
+    ],
+    "verification": [
+      "inventory.tsv"
+    ]
+  }
+}

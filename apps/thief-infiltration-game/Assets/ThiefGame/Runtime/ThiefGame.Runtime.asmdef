@@ -1,0 +1,14 @@
+{
+  "name": "ThiefGame.Runtime",
+  "rootNamespace": "ThiefGame.Runtime",
+  "references": ["ThiefGame.Domain"],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

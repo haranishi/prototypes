@@ -1,7 +1,7 @@
 {
   "feature_name": "public-consolidation",
   "created_at": "2026-12-09T06:30:00Z",
-  "updated_at": "2026-12-09T06:30:00Z",
+  "updated_at": "2026-12-09T08:00:00Z",
   "language": "ja",
   "phase": "implementation",
   "approvals": {
@@ -31,7 +31,9 @@
       "tasks.md"
     ],
     "verification": [
-      "inventory.tsv"
+      "inventory.tsv",
+      "verification.md",
+      "commit-map.tsv"
     ]
   }
 }

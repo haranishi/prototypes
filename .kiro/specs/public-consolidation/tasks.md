@@ -5,10 +5,10 @@
   - _Requirements: 2, 7_
 - [x] 2. 仕様と判定の一覧
   - _Requirements: 7_
-- [ ] 3. 履歴の書き直しと取り込み
+- [x] 3. 履歴の書き直しと取り込み
   - 26本の既定ブランチを `apps/<名前>/` へ取り込み、作業のブランチ1本を `business-apps-rs/feat/saved-record-views` として書き直す。対応表を `commit-map.tsv` に残す
   - _Requirements: 1, 3_
-- [ ] 4. 検証
+- [x] 4. 検証
   - 中身、コミットの本数、作者と日時、コミット文、秘密情報の走査、ライセンスの表記を `verification.md` に残す
   - _Requirements: 1, 4_
 - [ ] 5. 送る

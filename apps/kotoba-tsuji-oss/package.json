@@ -1,0 +1,19 @@
+{
+  "name": "kotoba-tsuji",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "devDependencies": { "playwright": "1.62.1" },
+  "type": "module",
+  "description": "江戸風クロスワード「ことば辻」。辻（言葉の交わり）の数で難しさを選び、盤は毎回組み立てる",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "test": "npm run test:unit && npm run test:e2e",
+    "test:unit": "node --test \"tests/unit/**/*.test.mjs\"",
+    "test:e2e": "node --test --test-concurrency=1 \"tests/e2e/**/*.test.mjs\"",
+    "validate:words": "node tools/validate-words.mjs",
+    "sim": "node tools/sim-levels.mjs",
+    "shots": "node tools/shots.mjs",
+    "og": "node tools/make-og.mjs"
+  }
+}

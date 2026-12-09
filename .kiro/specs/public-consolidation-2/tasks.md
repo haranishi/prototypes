@@ -5,10 +5,10 @@
   - _Requirements: 2_
 - [x] 2. 仕様と判定の一覧
   - _Requirements: 2_
-- [ ] 3. 履歴の書き直しと取り込み
+- [x] 3. 履歴の書き直しと取り込み
   - 既定ブランチを `apps/relay/` へ取り込む。閉じた PR のブランチ1本は持ってこない（`design.md`）。対応表を `commit-map.tsv` に残す
   - _Requirements: 1_
-- [ ] 4. 検証
+- [x] 4. 検証
   - 中身、コミットの本数、作者と日時、コミット文、秘密情報の走査、ライセンスの表記を `verification.md` に残す
   - _Requirements: 1_
 - [ ] 5. 送る

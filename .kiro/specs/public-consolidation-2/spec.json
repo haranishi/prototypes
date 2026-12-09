@@ -1,9 +1,9 @@
 {
   "feature_name": "public-consolidation-2",
   "created_at": "2026-12-09T08:00:00Z",
-  "updated_at": "2026-12-09T08:00:00Z",
+  "updated_at": "2026-12-09T08:45:00Z",
   "language": "ja",
-  "phase": "tasks-generated",
+  "phase": "implementation",
   "approvals": {
     "requirements": {
       "generated": true,

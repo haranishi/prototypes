@@ -50,3 +50,5 @@ Paused public prototypes and small tools by the same maintainer, kept in one rep
 ## 元のリポジトリ
 
 2026年12月に、26本の公開リポジトリ（`haranishi/<名前>`）をここへまとめました。履歴はそのまま持ってきています。コミット文の `haranishi/<名前>#番号` は、元のリポジトリの PR を指します。
+
+元のリポジトリは読み取り専用にしてあり、全ブランチと PR の記録の控えを取ったうえで消す予定です。消したあとは、元のリポジトリへのリンク（コミット文の PR 番号を含む）は開けなくなります。

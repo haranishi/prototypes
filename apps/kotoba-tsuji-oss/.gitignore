@@ -1,0 +1,17 @@
+node_modules/
+test-results/
+.DS_Store
+
+# 撮り直せる生成物（npm run shots）
+shots/
+
+# 私用の指示・評価記録を公開コピーに含めない。
+.agent-harness/
+
+# プロモ動画の生成物（tools/promo/render-promo.mjs が書き出す）
+tools/promo/*.mp4
+tools/promo/*.wav
+tools/promo/*.mp3
+tools/promo/*.png
+tools/promo/*.jpg
+tools/promo/*.webm

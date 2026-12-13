@@ -28,7 +28,7 @@ The [roadmap](docs/roadmap.md) separates these stages. Text search scans string 
 
 ## Create your first customer list
 
-Install Rust stable (minimum 1.88) and a C toolchain: Xcode Command Line Tools on macOS or GCC/Clang on Linux.
+Install Rust stable (minimum 1.89) and a C toolchain: Xcode Command Line Tools on macOS or GCC/Clang on Linux.
 The target and CLI installation below are one-time setup; Node.js is only needed for browser tests.
 
 ```sh

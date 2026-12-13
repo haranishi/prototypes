@@ -28,7 +28,7 @@
 
 ## 顧客管理を1つ作る
 
-Rust stable（最低1.88）とCコンパイラを用意します。
+Rust stable（最低1.89）とCコンパイラを用意します。
 macOSではXcode Command Line Tools、LinuxではGCCまたはClangを使います。
 以下のtargetとCLIの導入は初回だけです。Node.jsはブラウザテストで使います。
 

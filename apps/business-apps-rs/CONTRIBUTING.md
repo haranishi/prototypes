@@ -6,7 +6,7 @@ There is no contributor registration requirement. Discussion and contributions m
 
 ## Prepare a working checkout
 
-Use Rust stable (minimum 1.88), a C toolchain, and the WASM target/CLI described in [Rust UI setup](docs/rust-ui.md).
+Use Rust stable (minimum 1.89), a C toolchain, and the WASM target/CLI described in [Rust UI setup](docs/rust-ui.md).
 From the repository root:
 
 ```sh
